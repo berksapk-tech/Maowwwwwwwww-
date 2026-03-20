@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Steam Account ⚡👑</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #f39c12;
+            --bg-body: #f4f7f6;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            background: #1a252f;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .brand-logo {
+            font-weight: 900;
+            font-size: 22px;
+            letter-spacing: -0.5px;
+            user-select: none;
+        }
+
+        #cheatTrigger { cursor: pointer; color: #f1c40f; }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+
+        .section-header {
+            font-size: 22px;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-bottom: 25px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .market-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .market-item {
+            background: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #ddd;
+            transition: 0.3s;
+        }
+
+        .market-item:hover { transform: translateY(-5px); }
+
+        .item-banner {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+        }
+
+        .item-info { padding: 15px; }
+
+        .item-title {
+            font-weight: bold; font-size: 15px; height: 40px; margin-bottom: 10px;
+            color: #2c3e50; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+        }
+
+        .item-price { color: #27ae60; font-size: 22px; font-weight: 800; margin-bottom: 15px; }
+
+        .action-btn {
+            background: var(--accent-color); color: white; border: none; width: 100%;
+            padding: 12px; border-radius: 6px; font-weight: bold; cursor: pointer; text-transform: uppercase; transition: 0.2s;
+        }
+
+        .action-btn:disabled { background: #bdc3c7; cursor: not-allowed; opacity: 0.7; }
+
+        #paymentLoader {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(26, 37, 47, 0.98); display: none; flex-direction: column;
+            justify-content: center; align-items: center; z-index: 10000; color: white;
+        }
+
+        .spin-icon { font-size: 50px; margin-bottom: 20px; color: var(--accent-color); animation: spin 1s linear infinite; }
+
+        #successPanel {
+            display: none; background: white; padding: 30px; border-radius: 12px;
+            border-top: 6px solid #27ae60; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .acc-data-row {
+            background: #f8f9fa; padding: 15px; border-radius: 8px; margin: 10px 0;
+            display: flex; justify-content: space-between; align-items: center; border: 1px solid #eee;
+        }
+
+        .copy-group { display: flex; align-items: center; gap: 10px; }
+        .copy-btn { cursor: pointer; color: #3498db; transition: 0.2s; font-size: 18px; }
+        .copy-btn:hover { color: #2980b9; transform: scale(1.1); }
+
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="brand-logo">Free Steam Account ⚡<span id="cheatTrigger">👑</span></div>
+    </nav>
+
+    <div class="container">
+        <div id="marketView">
+            <h2 class="section-header">Aktif Steam Hesaplar</h2>
+            <div class="market-grid">
+                <div class="market-item">
+                    <img src="https://img.gta5-mods.com/q95/images/gta-v-definitive-edition-logo/32b414-GTAV-DefinitiveEdition_Logo_V5.png" class="item-banner">
+                    <div class="item-info">
+                        <div class="item-title">GTA V: Definitive Edition - Steam Account</div>
+                        <div class="item-price">0.00 TL</div>
+                        <button class="action-btn" id="lock-gta" onclick="startOrder('gta')">Hemen Al</button>
+                    </div>
+                </div>
+
+                <div class="market-item">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXn88iBWh1qR9VRaqD38Fpi7wrzsswGxAJA7djAHKVgHaJQPMtZM7xLbKxttvNAdhrp_FQ0Hsf4-EEksZ6kEh8CPOjVtbY3-xy7k5A6NGvGjhc9NK1Zmg4yZ1qapyLkMvc2a18OYzR96w/s1600/1680x1050_A.jpg" class="item-banner">
+                    <div class="item-info">
+                        <div class="item-title">Euro Truck Simulator 2 - Steam Account</div>
+                        <div class="item-price">0.00 TL</div>
+                        <button class="action-btn" id="lock-ets2" onclick="startOrder('ets2')">Hemen Al</button>
+                    </div>
+                </div>
+
+                <div class="market-item">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1746471508" class="item-banner">
+                    <div class="item-info">
+                        <div class="item-title">Forza Horizon 5 - Steam Account</div>
+                        <div class="item-price">0.00 TL</div>
+                        <button class="action-btn" id="lock-fh5" onclick="startOrder('fh5')">Hemen Al</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="successPanel">
+            <h2 style="color:#27ae60; margin-top: 0;">Sipariş Teslim Edildi! ✅</h2>
+            
+            <div class="acc-data-row">
+                <span style="color: #888;">Kullanıcı Adı:</span>
+                <div class="copy-group">
+                    <span id="displayID" style="font-weight: 700;"></span>
+                    <i class="fas fa-copy copy-btn" title="Kopyala" onclick="copyText('displayID', this)"></i>
+                </div>
+            </div>
+            
+            <div class="acc-data-row">
+                <span style="color: #888;">Şifre:</span>
+                <div class="copy-group">
+                    <input type="password" id="displayPW" readonly style="border:none; background:none; font-weight:700; text-align:right; font-size: 16px; outline:none; width: 140px;">
+                    <i class="fas fa-eye" style="cursor:pointer; color: #999;" onclick="togglePass()"></i>
+                    <i class="fas fa-copy copy-btn" title="Kopyala" onclick="copyText('displayPW', this)"></i>
+                </div>
+            </div>
+
+            <p style="color: #e67e22; font-size: 12px; margin: 20px 0;">* 12 saatlik alım sınırı devrededir.</p>
+            <button class="action-btn" onclick="backToMenu()" style="background: #34495e;">Menüye Dön</button>
+        </div>
+    </div>
+
+    <div id="paymentLoader">
+        <i class="fas fa-circle-notch spin-icon"></i>
+        <div style="font-size: 18px; font-weight: bold;">SİSTEM DOĞRULANIYOR...</div>
+    </div>
+
+    <script>
+        const accountDB = {
+            gta: [{u: "alicgntoraman", p: "200820132008"}, {u: "kostagjorcepetrov", p: "marpanov_free15"}],
+            ets2: [{u: "cbrgb03619", p: "KEVINHo24."}, {u: "lc4tk0bn9fs5", p: "Polopolo9"}, {u: "ljto83479", p: "DXPzyqv4Vkhp"}, {u: "vezmq71773", p: "https://funpay.com/users/4341129/"}],
+            fh5: [{u: "monsterice4566", p: "Zara13ssd"}, {u: "qqq2549", p: "playerok.com/profile/QAVIX"}, {u: "ecatv498", p: "r42t7046xk1"}]
+        };
+
+        window.onload = checkRestrictions;
+
+        function checkRestrictions() {
+            ['gta', 'ets2', 'fh5'].forEach(game => {
+                const lockUntil = localStorage.getItem('lock_' + game);
+                const btn = document.getElementById('lock-' + game);
+                if (lockUntil && new Date().getTime() < lockUntil) {
+                    btn.disabled = true; btn.innerText = "KİLİTLİ (12s)";
+                } else {
+                    btn.disabled = false; btn.innerText = "Hemen Al";
+                }
+            });
+        }
+
+        function startOrder(game) {
+            document.getElementById('paymentLoader').style.display = 'flex';
+            setTimeout(() => {
+                localStorage.setItem('lock_' + game, new Date().getTime() + (12 * 60 * 60 * 1000));
+                document.getElementById('paymentLoader').style.display = 'none';
+                document.getElementById('marketView').style.display = 'none';
+                document.getElementById('successPanel').style.display = 'block';
+                const pool = accountDB[game];
+                const selected = pool[Math.floor(Math.random() * pool.length)];
+                document.getElementById('displayID').innerText = selected.u;
+                document.getElementById('displayPW').value = selected.p;
+            }, 2500);
+        }
+
+        function copyText(elementId, btnIcon) {
+            const el = document.getElementById(elementId);
+            const textToCopy = el.tagName === 'INPUT' ? el.value : el.innerText;
+            
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const oldClass = btnIcon.className;
+                btnIcon.className = "fas fa-check copy-btn";
+                btnIcon.style.color = "#27ae60";
+                setTimeout(() => {
+                    btnIcon.className = oldClass;
+                    btnIcon.style.color = "#3498db";
+                }, 1500);
+            });
+        }
+
+        function backToMenu() {
+            document.getElementById('successPanel').style.display = 'none';
+            document.getElementById('marketView').style.display = 'block';
+            checkRestrictions();
+        }
+
+        let secretClicks = 0;
+        document.getElementById('cheatTrigger').addEventListener('click', () => {
+            secretClicks++;
+            if (secretClicks >= 10) {
+                localStorage.clear();
+                alert("👑 Limitler Sıfırlandı!");
+                secretClicks = 0;
+                location.reload();
+            }
+        });
+
+        function togglePass() {
+            const pw = document.getElementById('displayPW');
+            pw.type = pw.type === "password" ? "text" : "password";
+        }
+    </script>
+</body>
+</html>
